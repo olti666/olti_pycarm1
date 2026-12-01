@@ -15,7 +15,21 @@ try:
     print(50/0)
 except ZeroDivisionError as e:
     print('Ka ndodhur nje gabim gjate ekzekutimit')
+def pjesetimi(a, b):
+    try:
+        print(a/b)
 
+    except Exception as e:
+        print('ka ndodhur nje gabim:', e.args)
+
+    else:
+        print('operacioni u krye me sukses')
+
+    finally:
+        print('programi perfundoi')
+
+
+pjesetimi(20, 0)
 
 try:
     with open('./xyz.py') as o:
